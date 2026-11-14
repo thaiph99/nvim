@@ -46,7 +46,6 @@ vim.pack.add({
   { src = gh "stevearc/conform.nvim" },
   { src = gh "kylechui/nvim-surround" },
   { src = gh "windwp/nvim-autopairs" },
-  { src = gh "github/copilot.vim" },
   { src = gh "mfussenegger/nvim-dap" },
   { src = gh "rcarriga/nvim-dap-ui" },
   { src = gh "nvim-neotest/nvim-nio" },

@@ -71,13 +71,6 @@ map("n", "<leader>dd", function()
   vim.diagnostic.open_float(nil, { scope = "line" })
 end, { desc = "Open diagnostic float" })
 
--- Copilot
-for key, fn in pairs { ["<A-l>"] = "Accept", ["<A-k>"] = "AcceptWord", ["<A-j>"] = "AcceptLine" } do
-  map("i", key, function()
-    vim.fn.feedkeys(vim.fn["copilot#" .. fn](), "")
-  end, { desc = "Copilot " .. fn, noremap = true, silent = true })
-end
-
 -- Telescope
 local function pick(name, opts)
   return function()

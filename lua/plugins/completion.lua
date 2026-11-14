@@ -11,7 +11,7 @@ require("blink.cmp").setup {
   completion = {
     documentation = { auto_show = true, auto_show_delay_ms = 200 },
     menu = { border = "rounded" },
-    ghost_text = { enabled = false }, -- copilot provides ghost text
+    ghost_text = { enabled = false },
   },
 
   signature = { enabled = true },

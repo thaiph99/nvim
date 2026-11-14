@@ -12,8 +12,7 @@ NVIM_APPNAME=nvimnative nvim          # first launch clones all plugins
 ```
 
 Then, inside Neovim, install the LSP servers and formatters with the single
-Mason command in [Tooling (Mason)](#tooling-mason), and run `:Copilot setup`
-to authenticate Copilot. Make sure the system dependencies below are present
+Mason command in [Tooling (Mason)](#tooling-mason), and make sure the system dependencies below are present
 first.
 
 ### System dependencies
@@ -28,7 +27,7 @@ Install these on the host before launching (use your package manager —
 | `gcc`/`make`         | telescope-fzf-native, Treesitter parsers          |
 | `ripgrep` (`rg`)     | Telescope live grep                               |
 | `fd`                 | Telescope find files (Debian: binary is `fdfind`) |
-| `node` + `npm`       | Copilot, prettier, JS/TS LSP                      |
+| `node` + `npm`       | prettier, JS/TS LSP                      |
 | `go`                 | gopls, gofumpt, goimports                         |
 | JDK (Java 17+)       | jdtls (Java LSP/DAP)                              |
 | `python3` + `pip`    | pyright, black, isort                            |
@@ -209,9 +208,3 @@ The statusline and tabline are plain Lua functions in `lua/plugins/ui.lua`
 | `<leader>du`   | Toggle DAP UI         |
 | `<leader>dh`   | Hover variables       |
 | `<leader>ds`   | Show scopes           |
-
-### Copilot
-
-| Key             | Action            |
-| --------------- | ----------------- |
-| `<A-l>` (insert)| Accept suggestion |
